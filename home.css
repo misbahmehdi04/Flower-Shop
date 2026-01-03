@@ -1,0 +1,85 @@
+/* ===== Gradient Glass Navbar ===== */
+
+.custom-navbar {
+    width: 100%;
+    padding: 18px 0;
+    background: linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.35),
+      rgba(0, 0, 0, 0.15)
+    );
+    backdrop-filter: blur(12px);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+  }
+  
+  .nav-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+  }
+  
+  /* Links */
+  .nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .nav-links a {
+    color: #e6f0ff;
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+  }
+  
+  /* underline glow */
+  .nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: #4dabf7;
+    box-shadow: 0 0 8px rgba(77, 171, 247, 0.8);
+    transition: width 0.3s ease;
+  }
+  
+  .nav-links a:hover::after,
+  .nav-links a.active::after {
+    width: 100%;
+  }
+  
+  /* Login button */
+  .nav-btn {
+    padding: 8px 18px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #2563eb, #38bdf8);
+    color: #ffffff;
+    font-weight: 600;
+  }
+  
+  .nav-btn:hover {
+    opacity: 0.9;
+  }
+  
+  /* Space below fixed navbar */
+  body {
+    padding-top: 90px;
+  }
